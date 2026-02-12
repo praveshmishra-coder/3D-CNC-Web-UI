@@ -7,6 +7,7 @@
 #include <cmath>
 #include <algorithm>
 
+
 // ---------------- CAMERA STATE ----------------
 float camDistance = 120.0f;
 float rotX = 30.0f;

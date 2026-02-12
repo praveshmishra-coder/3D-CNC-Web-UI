@@ -1,0 +1,9 @@
+# ninja log v7
+19	2019	7918131083821371	CMakeFiles/cnc_3d.dir/src/GCodeInterpreter.cpp.obj	ac2a88c8303eda18
+15	2074	7918131083766109	CMakeFiles/cnc_3d.dir/src/main.cpp.obj	e4ac15daf4541947
+2025	3207	7918131103871988	CMakeFiles/cnc_3d.dir/src/OpenGLVisualizer.cpp.obj	37f8abe9ebadddb7
+3215	3695	7918131115775227	cnc_3d.exe	5b09444dad455008
+52	1774	7918139480765804	CMakeFiles/cnc_3d.dir/src/main.cpp.obj	e4ac15daf4541947
+1790	2593	7918139498107100	cnc_3d.exe	5b09444dad455008
+75	1773	7918268433957880	CMakeFiles/cnc_3d.dir/src/main.cpp.obj	e4ac15daf4541947
+1783	2617	7918268451006806	cnc_3d.exe	5b09444dad455008
